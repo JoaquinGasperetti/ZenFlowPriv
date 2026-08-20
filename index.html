@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad · Zen Flow</title>
+<meta name="description" content="Política de privacidad de Zen Flow. Privacy Policy for Zen Flow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Old+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F0F1EA;
+    --card:#FBFAF6;
+    --ink:#23271F;
+    --ink-soft:#5B6055;
+    --moss:#4B5D45;
+    --moss-deep:#33402F;
+    --moss-pale:#E3E9DC;
+    --gold:#AD8A4E;
+    --amber-pale:#F3E9D4;
+    --amber-ink:#7C5E2C;
+    --hairline:rgba(35,39,31,.14);
+    --shadow:0 10px 30px rgba(35,39,31,.08);
+    --radius:22px;
+    --font-display:"Zen Old Mincho",serif;
+    --font-body:"Zen Kaku Gothic New","Segoe UI",system-ui,-apple-system,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; padding:0;
+    background:
+      radial-gradient(60% 40% at 85% 0%, rgba(75,93,69,.06) 0%, transparent 60%),
+      var(--paper);
+    color:var(--ink);
+    font-family:var(--font-body);
+    font-weight:400;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:56px 22px 90px}
+
+  header{text-align:center; padding:0 0 8px}
+  .enso{width:96px; height:96px; display:block; margin:0 auto 18px; opacity:.92}
+  h1{
+    font-family:var(--font-display); font-weight:500;
+    font-size:clamp(28px,6vw,42px); margin:0;
+    letter-spacing:.16em; color:var(--ink);
+  }
+  .sub{
+    color:var(--ink-soft); font-size:11px; letter-spacing:.32em;
+    margin-top:10px; font-weight:500; text-transform:uppercase;
+  }
+
+  .wave{display:block; width:100%; max-width:340px; margin:34px auto 30px; height:22px; opacity:.55}
+
+  .doc-title{
+    margin:0 0 4px; font-family:var(--font-display); font-weight:500;
+    font-size:clamp(19px,4.2vw,25px); color:var(--moss-deep); text-align:center;
+  }
+  .updated{text-align:center; color:var(--ink-soft); font-size:13px; margin:0 0 30px}
+
+  .langbar{display:flex; gap:8px; justify-content:center; margin:0 0 40px}
+  .langbar button{
+    font-family:var(--font-body); font-size:13px; font-weight:500; letter-spacing:.03em;
+    cursor:pointer; background:transparent; color:var(--moss-deep);
+    border:1px solid var(--hairline); border-radius:20px;
+    padding:8px 20px; min-width:76px; transition:.18s ease;
+  }
+  .langbar button:hover{border-color:var(--moss)}
+  .langbar button:focus-visible{outline:2px solid var(--moss); outline-offset:2px}
+  .langbar button[aria-pressed="true"]{background:var(--moss); color:#fff; border-color:var(--moss)}
+
+  section.card{
+    background:var(--card);
+    border:1px solid var(--hairline); border-radius:var(--radius);
+    padding:28px 30px; margin:0 0 18px;
+    box-shadow:var(--shadow);
+  }
+  .card__eyebrow{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:26px; height:26px; border-radius:50%;
+    background:var(--moss-pale); color:var(--moss-deep);
+    font-family:var(--font-body); font-size:11px; font-weight:700;
+    margin-right:10px; vertical-align:middle;
+  }
+  section.card h2{
+    margin:0 0 16px; font-family:var(--font-display); font-weight:500;
+    font-size:19px; color:var(--moss-deep);
+    display:flex; align-items:center;
+  }
+  section.card h3{margin:20px 0 8px; font-size:14.5px; color:var(--moss-deep); font-weight:700}
+  section.card p{margin:0 0 12px; color:var(--ink)}
+  section.card ul{margin:0 0 12px; padding-left:20px}
+  section.card li{margin-bottom:8px}
+  section.card a{color:var(--moss-deep); font-weight:500; text-decoration-color:rgba(75,93,69,.4)}
+  section.card a:hover{text-decoration-color:var(--moss-deep)}
+
+  .highlight{
+    background:var(--moss-pale); border-left:3px solid var(--moss);
+    padding:14px 18px; border-radius:12px; margin:0 0 14px; color:var(--moss-deep);
+  }
+  .warn{
+    background:var(--amber-pale); border-left:3px solid var(--gold);
+    padding:14px 18px; border-radius:12px; margin:0 0 14px; color:var(--amber-ink);
+  }
+  .placeholder{
+    background:none; border:1px dashed var(--hairline); border-radius:8px;
+    padding:2px 8px; font-size:.92em; color:var(--ink-soft); font-style:italic;
+  }
+
+  .contact{
+    text-align:center; background:var(--moss-deep); color:#F1F0E8;
+    border-radius:var(--radius); padding:30px 24px; margin-top:34px;
+  }
+  .contact p:first-child{
+    font-family:var(--font-display); font-size:17px; margin:0 0 8px; letter-spacing:.04em;
+  }
+  .contact a{color:#EFDCA8; font-weight:600; word-break:break-all}
+
+  footer{text-align:center; color:var(--ink-soft); font-size:12px; margin-top:30px; opacity:.75}
+
+  [hidden]{display:none !important}
+
+  @media (max-width:520px){
+    .wrap{padding:40px 16px 70px}
+    section.card{padding:20px 18px}
+  }
+
+  @media (prefers-reduced-motion:no-preference){
+    header, .wave, .langbar{animation:rise .6s ease both}
+    .wave{animation-delay:.1s}
+    .langbar{animation-delay:.18s}
+    section.card{animation:rise .5s ease both}
+    section.card:nth-of-type(1){animation-delay:.05s}
+    section.card:nth-of-type(2){animation-delay:.1s}
+    section.card:nth-of-type(3){animation-delay:.15s}
+    @keyframes rise{from{opacity:0; transform:translateY(8px)} to{opacity:1; transform:translateY(0)}}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <svg class="enso" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-label="Zen Flow">
+      <defs>
+        <linearGradient id="brush" x1="10" y1="10" x2="110" y2="110" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#33402F"/>
+          <stop offset="1" stop-color="#7C9270"/>
+        </linearGradient>
+      </defs>
+      <path d="M84 30 C100 42 104 66 92 84 C80 102 54 108 36 98 C18 88 10 64 20 46 C29 30 47 20 63 21"
+            fill="none" stroke="url(#brush)" stroke-width="7" stroke-linecap="round"/>
+    </svg>
+    <h1>ZEN FLOW</h1>
+    <div class="sub">Meditación · Enfoque · Calma</div>
+  </header>
+
+  <svg class="wave" viewBox="0 0 340 22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <path d="M2 11 C 30 -3, 55 25, 85 11 S 140 -3, 170 11 S 225 25, 255 11 S 310 -3, 338 11"
+          fill="none" stroke="#4B5D45" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+
+  <div class="langbar">
+    <button id="btn-es" onclick="setLang('es')" aria-pressed="true">Español</button>
+    <button id="btn-en" onclick="setLang('en')" aria-pressed="false">English</button>
+  </div>
+
+  <!-- ══════════════════════════ ESPAÑOL ══════════════════════════ -->
+  <main id="es">
+    <h2 class="doc-title" style="text-align:center; margin-bottom:4px">Política de Privacidad</h2>
+    <p class="updated">Última actualización: 20 de agosto de 2026</p>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">01</span>Resumen</h2>
+      <div class="highlight">
+        <strong>Zen Flow no te pide crear una cuenta</strong> ni te solicita tu nombre
+        o correo electrónico para usar la app. Los únicos datos que salen de tu
+        dispositivo son los que gestionan los servicios de Google que usamos para
+        mostrar anuncios, medir el uso de la app y procesar compras.
+      </div>
+      <p>
+        Esta página explica qué información trata Zen Flow, con qué finalidad y con
+        quién se comparte.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">02</span>Quiénes somos</h2>
+      <p>
+        Zen Flow (la «App») es una aplicación comercial de tipo freemium desarrollada
+        y publicada por <strong>HK Emtrentainment</strong> (el «Desarrollador»). Este
+        servicio se ofrece tal cual y está pensado para usarse tal como se presenta.
+      </p>
+      <p>
+        Identificador de la aplicación en Google Play:
+        <span class="placeholder">com.hkemtrentainment.zenflow — completar antes de publicar</span>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">03</span>Información que recopilamos</h2>
+      <h3>3.1 Datos que no nos das directamente</h3>
+      <p>
+        Zen Flow no requiere que crees una cuenta ni que nos envíes tu nombre o
+        correo electrónico. Sin embargo, para funcionar la App utiliza servicios de
+        terceros que pueden recopilar información no identificable personalmente,
+        como el identificador de publicidad de tu dispositivo y datos de uso.
+      </p>
+      <p>Políticas de privacidad de los proveedores que usamos:</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services</a></li>
+        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Analytics for Firebase</a></li>
+      </ul>
+      <h3>3.2 Preferencias guardadas en tu dispositivo</h3>
+      <p>
+        La App guarda localmente ajustes como el idioma elegido o tu progreso dentro
+        del juego. Esta información no sale del dispositivo salvo que actives una
+        copia de seguridad a través de tu cuenta de Google Play.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">04</span>Datos de registro y analíticas</h2>
+      <p>
+        Cada vez que usas Zen Flow, recopilamos datos técnicos mediante
+        <strong>Firebase Analytics</strong>: modelo del dispositivo, versión del
+        sistema operativo, configuración de la app, fecha y hora de uso, tiempo de
+        sesión, niveles superados y otras estadísticas de uso.
+      </p>
+      <p>
+        Usamos esta información exclusivamente para mejorar la jugabilidad y
+        equilibrar la dificultad de la App, no para identificarte personalmente.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">05</span>Publicidad (AdMob)</h2>
+      <p>
+        Zen Flow contiene anuncios de terceros servidos a través de la red de
+        <strong>Google AdMob</strong>. Estos servicios pueden usar identificadores de
+        dispositivo, cookies y tecnologías similares para recopilar datos y ofrecer
+        anuncios personalizados según tus intereses.
+      </p>
+      <p>
+        Puedes desactivar la personalización de anuncios desde
+        <em>Ajustes ▸ Google ▸ Anuncios</em> en tu dispositivo Android.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">06</span>Compras integradas</h2>
+      <p>
+        Ofrecemos compras dentro de la App para desbloquear funciones, como
+        eliminar los anuncios. Todas las transacciones se procesan de forma segura
+        a través de <strong>Google Play Billing</strong>.
+      </p>
+      <p>
+        No procesamos, recopilamos ni tenemos acceso a tu información financiera,
+        números de tarjeta ni datos de facturación.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">07</span>Privacidad infantil</h2>
+      <p>
+        Zen Flow no está dirigida a personas menores de 13 años y no recopilamos a
+        sabiendas información de identificación personal de niños menores de esa
+        edad. Si descubrimos que un menor nos ha proporcionado información
+        personal, la eliminamos de inmediato.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">08</span>Tus derechos</h2>
+      <p>
+        Según dónde residas, normativas como el RGPD (Unión Europea) o la CCPA
+        (California) pueden otorgarte derechos de acceso, rectificación, supresión
+        y oposición sobre tus datos.
+      </p>
+      <p>
+        Como el Desarrollador no almacena información personal identificable, para
+        los datos que tratan Google AdMob o Firebase Analytics como responsables
+        independientes, puedes ejercer tus derechos directamente con Google
+        mediante los enlaces de la sección 3, o restableciendo tu identificador de
+        publicidad desde los ajustes del dispositivo.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">09</span>Cambios en esta política</h2>
+      <p>
+        Podemos actualizar esta Política de Privacidad de vez en cuando. Te
+        recomendamos revisar esta página periódicamente: cualquier cambio se
+        publicará aquí con una nueva fecha de «última actualización».
+      </p>
+    </section>
+
+    <div class="contact">
+      <p>¿Preguntas sobre esta política?</p>
+      <p><a href="mailto:hkentrentainment@gmail.com">hkentrentainment@gmail.com</a></p>
+    </div>
+  </main>
+
+  <!-- ══════════════════════════ ENGLISH ══════════════════════════ -->
+  <main id="en" hidden>
+    <h2 class="doc-title" style="text-align:center; margin-bottom:4px">Privacy Policy</h2>
+    <p class="updated">Last updated: August 20, 2026</p>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">01</span>Summary</h2>
+      <div class="highlight">
+        <strong>Zen Flow does not ask you to create an account</strong>, and never
+        requests your name or email address to use the app. The only data that
+        leaves your device is handled by the Google services we use to show ads,
+        measure app usage and process purchases.
+      </div>
+      <p>
+        This page explains what information Zen Flow handles, why, and who it is
+        shared with.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">02</span>Who we are</h2>
+      <p>
+        Zen Flow (the “App”) is a freemium commercial application developed and
+        published by <strong>HK Emtrentainment</strong> (the “Developer”). This
+        service is provided as is and is intended to be used as it is presented.
+      </p>
+      <p>
+        Google Play application ID:
+        <span class="placeholder">com.hkemtrentainment.zenflow — fill in before publishing</span>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">03</span>Information we collect</h2>
+      <h3>3.1 Data you don't give us directly</h3>
+      <p>
+        Zen Flow does not require you to create an account or send us your name or
+        email address. To operate, however, the App uses third-party services that
+        may collect information used to identify you anonymously, such as your
+        device's advertising ID and usage data.
+      </p>
+      <p>Privacy policies of the providers we use:</p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services</a></li>
+        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google AdMob</a></li>
+        <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Google Analytics for Firebase</a></li>
+      </ul>
+      <h3>3.2 Data stored on your device</h3>
+      <p>
+        The App locally stores settings such as your chosen language and your
+        in-game progress. This information does not leave the device unless you
+        enable backup through your Google Play account.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">04</span>Log data and analytics</h2>
+      <p>
+        Every time you use Zen Flow, we collect technical data through
+        <strong>Firebase Analytics</strong>: device model, operating system
+        version, app settings, date and time of use, session length, levels
+        completed, and other usage statistics.
+      </p>
+      <p>
+        We use this information solely to improve gameplay and balance the App's
+        difficulty, not to identify you personally.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">05</span>Advertising (AdMob)</h2>
+      <p>
+        Zen Flow contains third-party ads served through the
+        <strong>Google AdMob</strong> network. These services may use device
+        identifiers, cookies and similar technologies to collect data and serve
+        personalized ads based on your interests.
+      </p>
+      <p>
+        You can turn off ad personalization from
+        <em>Settings ▸ Google ▸ Ads</em> on your Android device.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">06</span>In-app purchases</h2>
+      <p>
+        We offer in-app purchases to unlock features, such as removing ads. All
+        transactions are processed securely through <strong>Google Play
+        Billing</strong>.
+      </p>
+      <p>
+        We do not process, collect, or have access to your financial information,
+        card numbers, or billing data.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">07</span>Children's privacy</h2>
+      <p>
+        Zen Flow is not directed to individuals under the age of 13, and we do not
+        knowingly collect personally identifiable information from children under
+        that age. If we discover that a child has provided us with personal
+        information, we remove it immediately.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">08</span>Your rights</h2>
+      <p>
+        Depending on where you live, laws such as the GDPR (European Union) or the
+        CCPA (California) may grant you rights of access, rectification, erasure
+        and objection over your data.
+      </p>
+      <p>
+        Since the Developer does not store personally identifiable information,
+        for data processed by Google AdMob or Firebase Analytics as independent
+        controllers, you can exercise your rights directly with Google via the
+        links in section 3, or by resetting your advertising ID in your device
+        settings.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2><span class="card__eyebrow">09</span>Changes to this policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. We recommend
+        reviewing this page periodically: any changes will be posted here with a
+        new "last updated" date.
+      </p>
+    </section>
+
+    <div class="contact">
+      <p>Questions about this policy?</p>
+      <p><a href="mailto:hkentrentainment@gmail.com">hkentrentainment@gmail.com</a></p>
+    </div>
+  </main>
+
+  <footer>© 2026 HK Emtrentainment · Zen Flow</footer>
+</div>
+
+<script>
+  function setLang(lang){
+    document.getElementById('es').hidden = (lang !== 'es');
+    document.getElementById('en').hidden = (lang !== 'en');
+    document.getElementById('btn-es').setAttribute('aria-pressed', lang === 'es');
+    document.getElementById('btn-en').setAttribute('aria-pressed', lang === 'en');
+    document.documentElement.lang = lang;
+    try { history.replaceState(null, '', lang === 'en' ? '#en' : '#es'); } catch (e) {}
+  }
+  (function(){
+    var hash = (location.hash || '').replace('#','');
+    if (hash === 'en' || hash === 'es') { setLang(hash); return; }
+    var nav = (navigator.language || 'es').toLowerCase();
+    setLang(nav.indexOf('es') === 0 ? 'es' : 'en');
+  })();
+</script>
+</body>
+</html>
